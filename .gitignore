@@ -1,0 +1,45 @@
+## .NET Core
+bin/
+obj/
+out/
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+
+## NuGet
+*.nupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+## Secrets — NEVER commit these
+appsettings.Development.json
+appsettings.Production.json
+*.pfx
+secrets.json
+
+## VS Code / Rider
+.idea/
+.vscode/
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Database
+*.mdf
+*.ldf
